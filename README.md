@@ -1,8 +1,8 @@
 # The World in One Day — Friday 4 December 2026
 
 [![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
-[![rank](https://make.fun/badge/geeldorus/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
-[![reward](https://make.fun/badge/geeldorus/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/geeldorus/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/geeldorus/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
 A code-drawn newspaper front page for the make.fun daily news image
 competition: 37 dated stories from 4 December 2026 — 12 illustrated big
